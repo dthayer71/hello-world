@@ -8,7 +8,13 @@ A new hello-world project. Its purpose isn't defined yet; update this section on
 
 ## How to run
 
-_To be filled in._
+Needs Python 3. From the repository folder, run:
+
+```
+python hello.py
+```
+
+It prints `Hello, World!`. On Windows, if `python` isn't found, try `py hello.py`.
 
 ## How to test
 
